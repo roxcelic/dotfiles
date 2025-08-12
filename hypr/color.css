@@ -1,0 +1,14 @@
+@define-color mainBG alpha(@color3, 0.25);
+@define-color mainBorderTL @color2;
+@define-color mainBorderBR @color3;
+@define-color mainBorderInactive @color4;
+@define-color color1 rgba(255,255,255,1);
+@define-color color2 rgba(133,255,214,1);
+@define-color color3 rgba(0,69,46,1);
+@define-color color4 rgba(0,28,19,1);
+@define-color color5 rgba(255,255,255,1);
+@define-color error rgba(255,0,0,1);
+@define-color success rgba(0,255,0,1);
+@define-color special rgb(255, 0, 140);
+@define-color white rgba(255,255,255,1);
+@define-color black rgba(0,0,0,1);

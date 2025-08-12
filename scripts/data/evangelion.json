@@ -1,0 +1,90 @@
+{
+    "config": {
+        "updateCommand": "echo succesful",
+        "wallpaper": "/home/roxie/Pictures/sys/evangelion/wallpaper.jpg"
+    },
+    "conf": {
+        "data": [
+            ["mainBorderTL", "$color2"],
+            ["mainBorderBR", "$color3"],
+            ["mainBorderInactive", "$color4"],
+            ["mainBorderAngle", "$45deg"],
+
+            ["active_opacity", "1.0"],
+            ["inactive_opacity", "0.75"],
+
+            ["wallpaper", "~/Pictures/sys/evangelion/wallpaper.jpg"],
+            ["pfp", "$~/Pictures/sys/pfp.png"],
+
+            ["color1", "rgba(255,255,255,1)"],
+            ["color2", "rgba(255,0,200,1)"],
+            ["color3", "rgba(77,0,54,1)"],
+            ["color4", "rgba(87,87,87,1)"],
+            ["color5", "rgba(255,255,255,1)"],
+            ["error", "rgba(255,0,0,1)"],
+            ["success", "rgba(0,255,0,1)"],
+            ["special", "rgb(255, 0, 140)"],
+
+            ["white", "rgba(255,255,255,1)"],
+            ["black", "rgba(0,0,0,1)"]
+        ]
+    },
+    "css": {
+        "config": {
+            "def": "@define-color"
+        },
+        "data": [
+            ["mainBG", "alpha(@color3, 0.25)"],
+
+            ["mainBorderTL", "@color2"],
+            ["mainBorderBR", "@color3"],
+            ["mainBorderInactive", "@color4"],
+
+            ["color1", "rgba(255,255,255,1)"],
+            ["color2", "rgba(255,0,200,1)"],
+            ["color3", "rgba(77,0,54,1)"],
+            ["color4", "rgba(87,87,87,1)"],
+            ["color5", "rgba(255,255,255,1)"],
+            ["error", "rgba(255,0,0,1)"],
+            ["success", "rgba(0,255,0,1)"],
+            ["special", "rgb(255, 0, 140)"],
+
+            ["white", "rgba(255,255,255,1)"],
+            ["black", "rgba(0,0,0,1)"]
+        ]
+    },
+    "kitty": {
+        "data": [
+            ["foreground", "#fff"],
+            ["background", "#000000"],
+            ["background_opacity", "1.0"],
+            ["cursor", "#ff55aa"],
+
+            ["active_tab_foreground", "#976a72"],
+            ["active_tab_background", "#e5d9db"],
+            ["inactive_tab_foreground", "#ff55aa"],
+            ["inactive_tab_background", "#976a72"],
+
+            ["active_border_color", "#e5d9db"],
+            ["inactive_border_color", "#976a72"],
+            ["bell_border_color", "#baa5a9"],
+
+            ["color0", "#976a72"],
+            ["color1", "#9d02b5"],
+            ["color2", "#f5a9b8"],
+            ["color3", "#f5a9b8"],
+            ["color4", "#ff55aa"],
+            ["color5", "#f5a9b8"],
+            ["color6", "#74deff"],
+            ["color7", "#ff55aa"],
+            ["color8", "#f5a9b8"],
+            ["color9", "#f5a9b8"],
+            ["color10", "#f5a9b8"],
+            ["color11", "#f5a9b8"],
+            ["color12", "#f5a9b8"],
+            ["color13", "#f5a9b8"],
+            ["color14", "#f5a9b8"],
+            ["color15", "#f5a9b8"]
+        ]
+    }
+}

@@ -1,0 +1,71 @@
+@import '/home/roxie/.config/theme/color.css';
+
+* {
+    all:unset;
+    font-family: '3270 Nerd Font', monospace;
+    font-size: 18px;
+    outline: none;
+    border: none;
+    text-shadow:none;
+    background-color:transparent;
+    color: @black;
+    transition: all ease-in-out 0.1s;
+}
+
+
+window {
+    all:unset;
+    padding: 20px;
+    border: 3px solid rgba(0, 0, 0, 0.5);
+    border-radius: 13px;
+    background-color: alpha(@color3,.8);
+}
+
+#outer-box {    
+    border: none;
+}
+#scroll {
+    margin: 0px;
+    padding: 30px;
+    border: none;
+}
+#input {
+    all:unset;
+    margin-top:20px;
+    padding: 20px;
+    border-bottom: solid 1.5px @black;
+    color: @white;
+    border-radius:10px;
+    background-color: alpha(@color3,.2);
+}
+#input image {
+    border: none;
+    color: @blacks;
+    padding-right:10px;
+}
+
+#text {
+    color: @color1;
+}
+
+#entry arrow {
+    border: none;
+    color: white;
+}
+#entry:selected {
+    box-shadow: 1px 1px 5px rgba(255,255,255, .1);
+    
+    margin-left: 4px;
+    margin-bottom: 4px;
+
+    border-left: solid 3px @white;
+
+    background-color:transparent;
+}
+#entry:selected #text {
+    color: @color2;
+}
+
+#entry:drop(active) {
+    background-color: @color1;
+}
